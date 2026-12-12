@@ -2,7 +2,7 @@
 
 Your next favourite book, one search away. Parchment House is a full-stack online bookstore where readers can search 10,000+ books, add them to the cart and order from home, while the store owner manages stock and tracks sales from an admin dashboard.
 
-**Live demo:** \[your website link]
+**Live demo:** \🔗 Live demo: https://parchment-house-mern-bookstore.vercel.app
 **Demo video:** \[your LinkedIn post link]
 
 https://github.com/user-attachments/assets/cb163227-ae88-4e84-acef-ff595628b71d
